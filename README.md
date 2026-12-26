@@ -11,8 +11,15 @@ Two skills that let Claude edit Reels and Shorts for you. Nine looks inside.
 
 ## Watch the demos
 
-- [Stacked type demo, 16 seconds](media/demo-stacked-type-edit.mp4)
-- [Cut-out collage demo, 15 seconds](media/demo-cutout-collage-edit.mp4)
+**Stacked type**, for talking clips. Turn the sound on.
+
+https://github.com/user-attachments/assets/585f29af-d60a-41e0-8bf8-436c9622666e
+
+**Cut-out collage**, for photos.
+
+https://github.com/user-attachments/assets/53f3defc-52f7-49d5-90b0-7d7c46851535
+
+Download in full quality: [stacked type](media/demo-stacked-type-edit.mp4?raw=1), [cut-out collage](media/demo-cutout-collage-edit.mp4?raw=1)
 
 ## Install
 
