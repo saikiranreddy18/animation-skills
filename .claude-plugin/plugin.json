@@ -1,0 +1,9 @@
+{
+  "name": "animation-skills",
+  "version": "1.0.0",
+  "description": "Edit Reels and Shorts in nine looks: stacked type for talking clips, cut-out collage for photos.",
+  "author": { "name": "Sai Kiran" },
+  "homepage": "https://github.com/saikiranreddy18/animation-skills",
+  "repository": "https://github.com/saikiranreddy18/animation-skills",
+  "keywords": ["video", "reels", "shorts", "captions", "collage", "animation"]
+}

@@ -1,0 +1,57 @@
+{
+ "wall": {
+  "family": "collage",
+  "ink": "#10171d",
+  "hero": ["#10171d", "#10171d"],
+  "accent": "#2747c9",
+  "room": "wall",
+  "roles": {
+   "small": {"f": "Source Serif 4", "w": 400, "s": 0.068},
+   "hero": {"f": "Inter Tight", "w": 700, "s": 0.168},
+   "mid": {"f": "Inter Tight", "w": 700, "s": 0.08},
+   "accent": {"f": "Inter Tight", "w": 700, "s": 0.08, "i": 1, "c": "accent"},
+   "cap": {"f": "Source Serif 4", "w": 400, "s": 0.05}
+  }
+ },
+ "paper": {
+  "family": "collage",
+  "ink": "#10162c",
+  "hero": ["#2a55e8", "#1b34b8"],
+  "accent": "#2446d8",
+  "room": "paper",
+  "roles": {
+   "small": {"f": "Poppins", "w": 500, "s": 0.06},
+   "hero": {"f": "Poppins", "w": 700, "s": 0.104, "grad": 1, "reveal": "letters"},
+   "script": {"f": "Caveat", "w": 600, "s": 0.08}
+  }
+ },
+ "sage": {
+  "family": "collage",
+  "ink": "#17201c",
+  "hero": ["#17201c", "#17201c"],
+  "accent": "#0f4a38",
+  "room": "sage",
+  "roles": {
+   "small": {"f": "Playfair Display", "w": 700, "s": 0.056, "i": 1},
+   "hero": {"f": "Inter Tight", "w": 700, "s": 0.076},
+   "mid": {"f": "Inter Tight", "w": 500, "s": 0.054},
+   "sans": {"f": "Inter Tight", "w": 500, "s": 0.054}
+  },
+  "over": 0.004
+ },
+ "poster": {
+  "family": "collage",
+  "ink": "#ffffff",
+  "hero": ["#ffffff", "#ffffff"],
+  "accent": "#1c3afb",
+  "room": "poster",
+  "lift": 1,
+  "roles": {
+   "small": {"f": "Inter Tight", "w": 300, "s": 0.082},
+   "hero": {"f": "Inter Tight", "w": 400, "s": 0.137},
+   "bold": {"f": "Inter Tight", "w": 700, "s": 0.108},
+   "cap": {"f": "Inter Tight", "w": 400, "s": 0.052}
+  },
+  "over": 0.032
+ }
+}

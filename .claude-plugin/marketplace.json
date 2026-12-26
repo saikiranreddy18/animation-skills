@@ -1,0 +1,12 @@
+{
+  "name": "animation-skills",
+  "description": "Two skills that let Claude edit Reels and Shorts for you.",
+  "owner": { "name": "Sai Kiran" },
+  "plugins": [
+    {
+      "name": "animation-skills",
+      "source": "./",
+      "description": "Edit Reels and Shorts in nine looks: stacked type for talking clips, cut-out collage for photos."
+    }
+  ]
+}
